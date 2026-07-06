@@ -4,9 +4,6 @@
   <img width="100%" alt="장금청" src="https://github.com/user-attachments/assets/deb13585-0096-4d3c-989a-95308046a553" />
 </p>
 
-<p align="center">
-  <img src="https://capsule-render.vercel.app/render?type=soft&color=auto&height=200&section=header&text=JanggumCheong&fontSize=70&animation=fadeIn&fontAlignY=38" />
-</p>
 
 <p align="center">
   <img src="https://img.shields.io/badge/Main_Project-Janggeumi-b80f0a?style=for-the-badge&logo=typescript&logoColor=white" />
